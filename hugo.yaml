@@ -1,0 +1,18 @@
+baseURL: https://te2dy-r.github.io/jean-marc-lamblot.github.io/
+defaultContentLanguage: fr
+locale: fr
+title: Jean-Marc Lamblot
+theme: PaperMod
+
+enableRobotsTXT: true
+
+params:
+  description: Site de Jean-Marc Lamblot, artiste plasticien urbain
+  author: Jean-Marc Lamblot
+  defaultTheme: auto
+  homeInfoParams:
+    Title: Jean-Marc Lamblot
+    Content: |
+      Artiste plasticien urbain.
+
+      Bienvenue. Cette page présente le travail de Jean-Marc Lamblot, artiste plasticien urbain.
